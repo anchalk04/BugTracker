@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Report a Bug</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; background-color: #f4f4f4; }
+        .container { max-width: 500px; margin: 0 auto; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        input, textarea, select { width: 100%; padding: 10px; margin: 10px 0; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box;}
+        button { background-color: #007bff; color: white; padding: 10px; border: none; width: 100%; border-radius: 4px; cursor: pointer; }
+        button:hover { background-color: #0056b3; }
+        a { text-decoration: none; color: #666; display: block; text-align: center; margin-top: 10px;}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Report a New Bug</h2>
+        <form method="POST">
+            <label>Bug Title:</label>
+            <input type="text" name="title" required placeholder="e.g., Login button not working">
+            
+            <label>Description:</label>
+            <textarea name="description" rows="4" placeholder="Describe the issue..."></textarea>
+            
+            <label>Severity/Priority:</label>
+            <select name="priority">
+                <option value="Low">Low</option>
+                <option value="Medium" selected>Medium</option>
+                <option value="High">High</option>
+                <option value="Critical">Critical</option>
+            </select>
+            
+            <button type="submit">Submit Bug Report</button>
+        </form>
+        <a href="/">Back to Dashboard</a>
+    </div>
+</body>
+</html>
